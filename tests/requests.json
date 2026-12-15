@@ -1,0 +1,709 @@
+{
+  "parse configs create": [
+    "parse",
+    "configs",
+    "create",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"model\": \"ultra-2\", \"storage\": {\"save\": true, \"folder_id\": \"folder_id-value\"}, \"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"extensions\": {\"additional_formats\": [\"html\"], \"footnotes\": true, \"document_metadata\": true, \"word_level_bounding_boxes\": true, \"chunking\": {\"strategies\": [{\"strategy\": \"semantic\", \"max_characters\": 20}]}}, \"enhancements\": {\"detect\": [\"selections\"], \"figures\": {\"describe\": [\"all\"], \"include\": true, \"prompt\": \"prompt-value\"}, \"refine\": {\"modes\": [{\"mode\": \"tables\", \"prompt\": \"prompt-value\"}]}, \"spreadsheet\": {\"include_hidden\": [\"rows\"], \"trim_empty\": [\"rows\"], \"raw_values\": true, \"cell_formatting\": true}}}}"
+  ],
+  "parse configs list": [
+    "parse",
+    "configs",
+    "list"
+  ],
+  "parse configs delete-all": [
+    "parse",
+    "configs",
+    "delete-all",
+    "--yes"
+  ],
+  "parse configs get": [
+    "parse",
+    "configs",
+    "get",
+    "config-id-1"
+  ],
+  "parse configs update": [
+    "parse",
+    "configs",
+    "update",
+    "config-id-1",
+    "--if-match",
+    "test-etag",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"model\": \"ultra-2\", \"storage\": {\"save\": true, \"folder_id\": \"folder_id-value\"}, \"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"extensions\": {\"additional_formats\": [\"html\"], \"footnotes\": true, \"document_metadata\": true, \"word_level_bounding_boxes\": true, \"chunking\": {\"strategies\": [{\"strategy\": \"semantic\", \"max_characters\": 20}]}}, \"enhancements\": {\"detect\": [\"selections\"], \"figures\": {\"describe\": [\"all\"], \"include\": true, \"prompt\": \"prompt-value\"}, \"refine\": {\"modes\": [{\"mode\": \"tables\", \"prompt\": \"prompt-value\"}]}, \"spreadsheet\": {\"include_hidden\": [\"rows\"], \"trim_empty\": [\"rows\"], \"raw_values\": true, \"cell_formatting\": true}}}}"
+  ],
+  "parse configs delete": [
+    "parse",
+    "configs",
+    "delete",
+    "config-id-1",
+    "--yes",
+    "--if-match",
+    "test-etag"
+  ],
+  "extract configs create": [
+    "extract",
+    "configs",
+    "create",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"input_schema\": {\"type\": \"object\", \"properties\": {\"invoiceTotal\": {\"type\": \"number\"}}}, \"effort\": \"low\", \"confidence\": \"standard\", \"format\": \"all\"}}"
+  ],
+  "extract configs list": [
+    "extract",
+    "configs",
+    "list"
+  ],
+  "extract configs delete-all": [
+    "extract",
+    "configs",
+    "delete-all",
+    "--yes"
+  ],
+  "extract configs get": [
+    "extract",
+    "configs",
+    "get",
+    "config-id-1"
+  ],
+  "extract configs update": [
+    "extract",
+    "configs",
+    "update",
+    "config-id-1",
+    "--if-match",
+    "test-etag",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"input_schema\": {\"type\": \"object\", \"properties\": {\"invoiceTotal\": {\"type\": \"number\"}}}, \"effort\": \"low\", \"confidence\": \"standard\", \"format\": \"all\"}}"
+  ],
+  "extract configs delete": [
+    "extract",
+    "configs",
+    "delete",
+    "config-id-1",
+    "--yes",
+    "--if-match",
+    "test-etag"
+  ],
+  "split configs create": [
+    "split",
+    "configs",
+    "create",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"topics\": [{\"name\": \"name-value\", \"description\": \"description-value\"}], \"effort\": \"low\"}}"
+  ],
+  "split configs list": [
+    "split",
+    "configs",
+    "list"
+  ],
+  "split configs delete-all": [
+    "split",
+    "configs",
+    "delete-all",
+    "--yes"
+  ],
+  "split configs get": [
+    "split",
+    "configs",
+    "get",
+    "config-id-1"
+  ],
+  "split configs update": [
+    "split",
+    "configs",
+    "update",
+    "config-id-1",
+    "--if-match",
+    "test-etag",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"topics\": [{\"name\": \"name-value\", \"description\": \"description-value\"}], \"effort\": \"low\"}}"
+  ],
+  "split configs delete": [
+    "split",
+    "configs",
+    "delete",
+    "config-id-1",
+    "--yes",
+    "--if-match",
+    "test-etag"
+  ],
+  "classify configs create": [
+    "classify",
+    "configs",
+    "create",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"page_range\": \"1-2, 4\", \"classifications\": [{\"name\": \"name-value\", \"description\": \"description-value\"}]}}"
+  ],
+  "classify configs list": [
+    "classify",
+    "configs",
+    "list"
+  ],
+  "classify configs delete-all": [
+    "classify",
+    "configs",
+    "delete-all",
+    "--yes"
+  ],
+  "classify configs get": [
+    "classify",
+    "configs",
+    "get",
+    "config-id-1"
+  ],
+  "classify configs update": [
+    "classify",
+    "configs",
+    "update",
+    "config-id-1",
+    "--if-match",
+    "test-etag",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"page_range\": \"1-2, 4\", \"classifications\": [{\"name\": \"name-value\", \"description\": \"description-value\"}]}}"
+  ],
+  "classify configs delete": [
+    "classify",
+    "configs",
+    "delete",
+    "config-id-1",
+    "--yes",
+    "--if-match",
+    "test-etag"
+  ],
+  "tables configs create": [
+    "tables",
+    "configs",
+    "create",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"format\": \"all\", \"page_range\": \"1-2, 4\", \"effort\": \"low\"}}"
+  ],
+  "tables configs list": [
+    "tables",
+    "configs",
+    "list"
+  ],
+  "tables configs delete-all": [
+    "tables",
+    "configs",
+    "delete-all",
+    "--yes"
+  ],
+  "tables configs get": [
+    "tables",
+    "configs",
+    "get",
+    "config-id-1"
+  ],
+  "tables configs update": [
+    "tables",
+    "configs",
+    "update",
+    "config-id-1",
+    "--if-match",
+    "test-etag",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"format\": \"all\", \"page_range\": \"1-2, 4\", \"effort\": \"low\"}}"
+  ],
+  "tables configs delete": [
+    "tables",
+    "configs",
+    "delete",
+    "config-id-1",
+    "--yes",
+    "--if-match",
+    "test-etag"
+  ],
+  "charts configs create": [
+    "charts",
+    "configs",
+    "create",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"page_range\": \"1-2, 4\", \"data_points\": 2, \"export_formats\": \"all\", \"enhancements\": {\"zoom\": true}}}"
+  ],
+  "charts configs list": [
+    "charts",
+    "configs",
+    "list"
+  ],
+  "charts configs delete-all": [
+    "charts",
+    "configs",
+    "delete-all",
+    "--yes"
+  ],
+  "charts configs get": [
+    "charts",
+    "configs",
+    "get",
+    "config-id-1"
+  ],
+  "charts configs update": [
+    "charts",
+    "configs",
+    "update",
+    "config-id-1",
+    "--if-match",
+    "test-etag",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"page_range\": \"1-2, 4\", \"data_points\": 2, \"export_formats\": \"all\", \"enhancements\": {\"zoom\": true}}}"
+  ],
+  "charts configs delete": [
+    "charts",
+    "configs",
+    "delete",
+    "config-id-1",
+    "--yes",
+    "--if-match",
+    "test-etag"
+  ],
+  "pipeline configs create": [
+    "pipeline",
+    "configs",
+    "create",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"step\": {\"type\": \"parse\", \"config\": {\"model\": \"ultra-2\", \"storage\": {\"save\": true, \"folder_id\": \"folder_id-value\"}, \"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"extensions\": {\"additional_formats\": [\"html\"], \"footnotes\": true, \"document_metadata\": true, \"word_level_bounding_boxes\": true, \"chunking\": {\"strategies\": [{\"strategy\": \"semantic\", \"max_characters\": 20}]}}, \"enhancements\": {\"detect\": [\"selections\"], \"figures\": {\"describe\": [\"all\"], \"include\": true, \"prompt\": \"prompt-value\"}, \"refine\": {\"modes\": [{\"mode\": \"tables\", \"prompt\": \"prompt-value\"}]}, \"spreadsheet\": {\"include_hidden\": [\"rows\"], \"trim_empty\": [\"rows\"], \"raw_values\": true, \"cell_formatting\": true}}}}, \"children\": [{\"type\": \"extract\", \"config\": {\"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"input_schema\": {\"some_key\": {\"first_name\": {\"nested_key\": [1, \"two\", null, true]}}}, \"effort\": \"low\", \"confidence\": \"standard\", \"format\": \"all\"}}]}}"
+  ],
+  "pipeline configs list": [
+    "pipeline",
+    "configs",
+    "list"
+  ],
+  "pipeline configs delete-all": [
+    "pipeline",
+    "configs",
+    "delete-all",
+    "--yes"
+  ],
+  "pipeline configs get": [
+    "pipeline",
+    "configs",
+    "get",
+    "config-id-1"
+  ],
+  "pipeline configs update": [
+    "pipeline",
+    "configs",
+    "update",
+    "config-id-1",
+    "--if-match",
+    "test-etag",
+    "--body",
+    "{\"name\": \"name-value\", \"config\": {\"step\": {\"type\": \"parse\", \"config\": {\"model\": \"ultra-2\", \"storage\": {\"save\": true, \"folder_id\": \"folder_id-value\"}, \"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"extensions\": {\"additional_formats\": [\"html\"], \"footnotes\": true, \"document_metadata\": true, \"word_level_bounding_boxes\": true, \"chunking\": {\"strategies\": [{\"strategy\": \"semantic\", \"max_characters\": 20}]}}, \"enhancements\": {\"detect\": [\"selections\"], \"figures\": {\"describe\": [\"all\"], \"include\": true, \"prompt\": \"prompt-value\"}, \"refine\": {\"modes\": [{\"mode\": \"tables\", \"prompt\": \"prompt-value\"}]}, \"spreadsheet\": {\"include_hidden\": [\"rows\"], \"trim_empty\": [\"rows\"], \"raw_values\": true, \"cell_formatting\": true}}}}, \"children\": [{\"type\": \"extract\", \"config\": {\"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"input_schema\": {\"some_key\": {\"first_name\": {\"nested_key\": [1, \"two\", null, true]}}}, \"effort\": \"low\", \"confidence\": \"standard\", \"format\": \"all\"}}]}}"
+  ],
+  "pipeline configs delete": [
+    "pipeline",
+    "configs",
+    "delete",
+    "config-id-1",
+    "--yes",
+    "--if-match",
+    "test-etag"
+  ],
+  "parse run": [
+    "parse",
+    "run",
+    "--no-wait",
+    "--body",
+    "{\"async\": true, \"file_url\": \"file_url-value\", \"config\": {\"model\": \"ultra-2\", \"storage\": {\"save\": true, \"folder_id\": \"folder_id-value\"}, \"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"extensions\": {\"additional_formats\": [\"html\"], \"footnotes\": true, \"document_metadata\": true, \"word_level_bounding_boxes\": true, \"chunking\": {\"strategies\": [{\"strategy\": \"semantic\", \"max_characters\": 20}]}}, \"enhancements\": {\"detect\": [\"selections\"], \"figures\": {\"describe\": [\"all\"], \"include\": true, \"prompt\": \"prompt-value\"}, \"refine\": {\"modes\": [{\"mode\": \"tables\", \"prompt\": \"prompt-value\"}]}, \"spreadsheet\": {\"include_hidden\": [\"rows\"], \"trim_empty\": [\"rows\"], \"raw_values\": true, \"cell_formatting\": true}}}}"
+  ],
+  "parse status": [
+    "parse",
+    "status",
+    "parse-id-1"
+  ],
+  "parse cancel": [
+    "parse",
+    "cancel",
+    "parse-id-1",
+    "--yes"
+  ],
+  "parse result": [
+    "parse",
+    "result",
+    "parse-id-1"
+  ],
+  "classify run": [
+    "classify",
+    "run",
+    "--no-wait",
+    "--body",
+    "{\"file_url\": \"file_url-value\", \"config\": {\"page_range\": \"1-2, 4\", \"classifications\": [{\"name\": \"name-value\", \"description\": \"description-value\"}]}, \"async\": true}"
+  ],
+  "classify status": [
+    "classify",
+    "status",
+    "classify-id-1"
+  ],
+  "classify cancel": [
+    "classify",
+    "cancel",
+    "classify-id-1",
+    "--yes"
+  ],
+  "classify result": [
+    "classify",
+    "result",
+    "classify-id-1"
+  ],
+  "extract run": [
+    "extract",
+    "run",
+    "--no-wait",
+    "--body",
+    "{\"parse_id\": \"parse-1\", \"async\": true, \"config\": {\"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"input_schema\": {\"type\": \"object\", \"properties\": {\"invoiceTotal\": {\"type\": \"number\"}}}, \"effort\": \"low\", \"confidence\": \"standard\", \"format\": \"all\"}}"
+  ],
+  "extract status": [
+    "extract",
+    "status",
+    "extract-id-1"
+  ],
+  "extract cancel": [
+    "extract",
+    "cancel",
+    "extract-id-1",
+    "--yes"
+  ],
+  "extract result": [
+    "extract",
+    "result",
+    "extract-id-1"
+  ],
+  "split run": [
+    "split",
+    "run",
+    "--no-wait",
+    "--body",
+    "{\"parse_id\": \"parse-1\", \"async\": true, \"config\": {\"topics\": [{\"name\": \"name-value\", \"description\": \"description-value\"}], \"effort\": \"low\"}}"
+  ],
+  "split status": [
+    "split",
+    "status",
+    "split-id-1"
+  ],
+  "split cancel": [
+    "split",
+    "cancel",
+    "split-id-1",
+    "--yes"
+  ],
+  "split result": [
+    "split",
+    "result",
+    "split-id-1"
+  ],
+  "tables run": [
+    "tables",
+    "run",
+    "--no-wait",
+    "--body",
+    "{\"parse_id\": \"parse-1\", \"config\": {\"format\": \"all\", \"page_range\": \"1-2, 4\", \"effort\": \"low\"}, \"async\": true}"
+  ],
+  "tables status": [
+    "tables",
+    "status",
+    "tables-id-1"
+  ],
+  "tables cancel": [
+    "tables",
+    "cancel",
+    "tables-id-1",
+    "--yes"
+  ],
+  "tables result": [
+    "tables",
+    "result",
+    "tables-id-1"
+  ],
+  "batch run": [
+    "batch",
+    "run",
+    "--no-wait",
+    "--body",
+    "{\"file_urls\": [\"file_urls-value\"], \"config\": {\"model\": \"ultra-2\", \"storage\": {\"save\": true, \"folder_id\": \"folder_id-value\"}, \"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"extensions\": {\"additional_formats\": [\"html\"], \"footnotes\": true, \"document_metadata\": true, \"word_level_bounding_boxes\": true, \"chunking\": {\"strategies\": [{\"strategy\": \"semantic\", \"max_characters\": 20}]}}, \"enhancements\": {\"detect\": [\"selections\"], \"figures\": {\"describe\": [\"all\"], \"include\": true, \"prompt\": \"prompt-value\"}, \"refine\": {\"modes\": [{\"mode\": \"tables\", \"prompt\": \"prompt-value\"}]}, \"spreadsheet\": {\"include_hidden\": [\"rows\"], \"trim_empty\": [\"rows\"], \"raw_values\": true, \"cell_formatting\": true}}}}"
+  ],
+  "batch status": [
+    "batch",
+    "status",
+    "batch-id-1"
+  ],
+  "batch cancel": [
+    "batch",
+    "cancel",
+    "batch-id-1",
+    "--yes"
+  ],
+  "batch result": [
+    "batch",
+    "result",
+    "batch-id-1",
+    "--limit",
+    "1",
+    "--cursor",
+    "value-value"
+  ],
+  "charts run": [
+    "charts",
+    "run",
+    "--no-wait",
+    "--body",
+    "{\"parse_id\": \"parse-1\", \"async\": true, \"config\": {\"page_range\": \"1-2, 4\", \"data_points\": 2, \"export_formats\": \"all\", \"enhancements\": {\"zoom\": true}}}"
+  ],
+  "charts status": [
+    "charts",
+    "status",
+    "charts-id-1"
+  ],
+  "charts cancel": [
+    "charts",
+    "cancel",
+    "charts-id-1",
+    "--yes"
+  ],
+  "charts result": [
+    "charts",
+    "result",
+    "charts-id-1"
+  ],
+  "pipeline run": [
+    "pipeline",
+    "run",
+    "--no-wait",
+    "--body",
+    "{\"file_url\": \"file_url-value\", \"config\": {\"step\": {\"type\": \"parse\", \"config\": {\"model\": \"ultra-2\", \"storage\": {\"save\": true, \"folder_id\": \"folder_id-value\"}, \"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"extensions\": {\"additional_formats\": [\"html\"], \"footnotes\": true, \"document_metadata\": true, \"word_level_bounding_boxes\": true, \"chunking\": {\"strategies\": [{\"strategy\": \"semantic\", \"max_characters\": 20}]}}, \"enhancements\": {\"detect\": [\"selections\"], \"figures\": {\"describe\": [\"all\"], \"include\": true, \"prompt\": \"prompt-value\"}, \"refine\": {\"modes\": [{\"mode\": \"tables\", \"prompt\": \"prompt-value\"}]}, \"spreadsheet\": {\"include_hidden\": [\"rows\"], \"trim_empty\": [\"rows\"], \"raw_values\": true, \"cell_formatting\": true}}}}, \"children\": [{\"type\": \"extract\", \"config\": {\"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"input_schema\": {\"some_key\": {\"first_name\": {\"nested_key\": [1, \"two\", null, true]}}}, \"effort\": \"low\", \"confidence\": \"standard\", \"format\": \"all\"}}]}}"
+  ],
+  "pipeline status": [
+    "pipeline",
+    "status",
+    "pipeline-id-1"
+  ],
+  "pipeline cancel": [
+    "pipeline",
+    "cancel",
+    "pipeline-id-1",
+    "--yes"
+  ],
+  "pipeline result": [
+    "pipeline",
+    "result",
+    "pipeline-id-1"
+  ],
+  "usage": [
+    "usage",
+    "--from",
+    "value-value",
+    "--to",
+    "value-value"
+  ],
+  "webhook create": [
+    "webhook",
+    "create",
+    "--body",
+    "{\"url\": \"url-value\", \"events\": [\"parse.queued\"], \"description\": \"description-value\", \"headers\": {\"some_key\": \"headers-value\"}, \"secret\": \"secret-value\"}"
+  ],
+  "webhook list": [
+    "webhook",
+    "list"
+  ],
+  "webhook get": [
+    "webhook",
+    "get",
+    "webhook-id-1"
+  ],
+  "webhook update": [
+    "webhook",
+    "update",
+    "webhook-id-1",
+    "--body",
+    "{\"events\": [\"parse.queued\"], \"enabled\": true, \"description\": \"description-value\", \"headers\": {\"some_key\": \"headers-value\"}, \"secret\": \"secret-value\"}"
+  ],
+  "webhook delete": [
+    "webhook",
+    "delete",
+    "webhook-id-1",
+    "--yes"
+  ],
+  "webhook rotate": [
+    "webhook",
+    "rotate",
+    "webhook-id-1",
+    "--yes"
+  ],
+  "webhook ping": [
+    "webhook",
+    "ping",
+    "webhook-id-1"
+  ],
+  "settings org get": [
+    "settings",
+    "org",
+    "get"
+  ],
+  "evals parse dataset create": [
+    "evals",
+    "parse",
+    "dataset",
+    "create",
+    "--body",
+    "{\"name\": \"name-value\", \"documents\": [{\"file_url\": \"file_url-value\", \"ground_truth_url\": \"ground_truth_url-value\"}]}"
+  ],
+  "evals parse dataset get": [
+    "evals",
+    "parse",
+    "dataset",
+    "get",
+    "dataset-id-1"
+  ],
+  "evals parse dataset delete": [
+    "evals",
+    "parse",
+    "dataset",
+    "delete",
+    "dataset-id-1",
+    "--yes"
+  ],
+  "evals parse create": [
+    "evals",
+    "parse",
+    "create",
+    "--body",
+    "{\"name\": \"name-value\", \"dataset_id\": \"dataset_id-value\", \"weights\": {\"words\": 100, \"layout\": 0, \"tables\": 0, \"structure\": 0, \"text_styles\": 0, \"formulas\": 0, \"numbers\": 0, \"checkboxes\": 0, \"paragraphs\": 0}}"
+  ],
+  "evals parse get": [
+    "evals",
+    "parse",
+    "get",
+    "eval-id-1"
+  ],
+  "evals parse run": [
+    "evals",
+    "parse",
+    "run",
+    "--no-wait",
+    "--body",
+    "{\"name\": \"name-value\", \"eval_id\": \"eval_id-value\", \"config\": {\"model\": \"ultra-2\", \"storage\": {\"save\": true, \"folder_id\": \"folder_id-value\"}, \"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"extensions\": {\"additional_formats\": [\"html\"], \"footnotes\": true, \"document_metadata\": true, \"word_level_bounding_boxes\": true, \"chunking\": {\"strategies\": [{\"strategy\": \"semantic\", \"max_characters\": 20}]}}, \"enhancements\": {\"detect\": [\"selections\"], \"figures\": {\"describe\": [\"all\"], \"include\": true, \"prompt\": \"prompt-value\"}, \"refine\": {\"modes\": [{\"mode\": \"tables\", \"prompt\": \"prompt-value\"}]}, \"spreadsheet\": {\"include_hidden\": [\"rows\"], \"trim_empty\": [\"rows\"], \"raw_values\": true, \"cell_formatting\": true}}}}"
+  ],
+  "evals parse status": [
+    "evals",
+    "parse",
+    "status",
+    "run-id-1"
+  ],
+  "evals parse cancel": [
+    "evals",
+    "parse",
+    "cancel",
+    "run-id-1",
+    "--yes"
+  ],
+  "evals parse result": [
+    "evals",
+    "parse",
+    "result",
+    "run-id-1"
+  ],
+  "evals parse runs": [
+    "evals",
+    "parse",
+    "runs",
+    "eval-id-1",
+    "--limit",
+    "1",
+    "--cursor",
+    "value-value"
+  ],
+  "evals extract dataset create": [
+    "evals",
+    "extract",
+    "dataset",
+    "create",
+    "--body",
+    "{\"name\": \"name-value\", \"parse_config\": {\"model\": \"ultra-2\", \"storage\": {\"save\": true, \"folder_id\": \"folder_id-value\"}, \"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"extensions\": {\"additional_formats\": [\"html\"], \"footnotes\": true, \"document_metadata\": true, \"word_level_bounding_boxes\": true, \"chunking\": {\"strategies\": [{\"strategy\": \"semantic\", \"max_characters\": 20}]}}, \"enhancements\": {\"detect\": [\"selections\"], \"figures\": {\"describe\": [\"all\"], \"include\": true, \"prompt\": \"prompt-value\"}, \"refine\": {\"modes\": [{\"mode\": \"tables\", \"prompt\": \"prompt-value\"}]}, \"spreadsheet\": {\"include_hidden\": [\"rows\"], \"trim_empty\": [\"rows\"], \"raw_values\": true, \"cell_formatting\": true}}}, \"input_schema\": {\"type\": \"object\", \"properties\": {\"invoiceTotal\": {\"type\": \"number\"}}}, \"documents\": [{\"file_url\": \"file_url-value\", \"ground_truth_url\": \"ground_truth_url-value\"}]}"
+  ],
+  "evals extract dataset get": [
+    "evals",
+    "extract",
+    "dataset",
+    "get",
+    "dataset-id-1"
+  ],
+  "evals extract dataset delete": [
+    "evals",
+    "extract",
+    "dataset",
+    "delete",
+    "dataset-id-1",
+    "--yes"
+  ],
+  "evals extract create": [
+    "evals",
+    "extract",
+    "create",
+    "--body",
+    "{\"name\": \"name-value\", \"dataset_id\": \"dataset_id-value\", \"weights\": {\"field_accuracy\": 100}}"
+  ],
+  "evals extract get": [
+    "evals",
+    "extract",
+    "get",
+    "eval-id-1"
+  ],
+  "evals extract run": [
+    "evals",
+    "extract",
+    "run",
+    "--no-wait",
+    "--body",
+    "{\"name\": \"name-value\", \"eval_id\": \"eval_id-value\", \"config\": {\"page_range\": \"1-2, 4\", \"prompt\": \"prompt-value\", \"input_schema\": {\"type\": \"object\", \"properties\": {\"invoiceTotal\": {\"type\": \"number\"}}}, \"effort\": \"low\", \"confidence\": \"standard\", \"format\": \"all\"}}"
+  ],
+  "evals extract status": [
+    "evals",
+    "extract",
+    "status",
+    "run-id-1"
+  ],
+  "evals extract cancel": [
+    "evals",
+    "extract",
+    "cancel",
+    "run-id-1",
+    "--yes"
+  ],
+  "evals extract result": [
+    "evals",
+    "extract",
+    "result",
+    "run-id-1"
+  ],
+  "evals extract runs": [
+    "evals",
+    "extract",
+    "runs",
+    "eval-id-1",
+    "--limit",
+    "1",
+    "--cursor",
+    "value-value"
+  ],
+  "evals datasets list": [
+    "evals",
+    "datasets",
+    "list",
+    "--limit",
+    "1",
+    "--cursor",
+    "value-value",
+    "--type",
+    "parse"
+  ],
+  "evals list": [
+    "evals",
+    "list",
+    "--limit",
+    "1",
+    "--cursor",
+    "value-value",
+    "--type",
+    "parse"
+  ]
+}

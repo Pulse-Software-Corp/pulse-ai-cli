@@ -1,0 +1,65 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pulse-ai-cli"
+version = "2.0.0"
+description = "Pulse API v2 — document processing, pipelines and evals from the terminal"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["pulse", "document-extraction", "ocr", "pdf", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+dependencies = [
+    "click>=8.2,<9",
+    "pulse-ai>=2.1.0,<3",
+    "pyyaml>=6",
+    "jsonschema>=4.22",
+    "tomlkit>=0.13",
+    "rich>=13.7",
+    "httpx>=0.28",
+    "keyring>=24",
+]
+
+[project.urls]
+Homepage = "https://runpulse.com"
+Documentation = "https://docs.runpulse.com/v2/agents/cli"
+Repository = "https://github.com/Pulse-Software-Corp/pulse-ai-cli"
+Changelog = "https://github.com/Pulse-Software-Corp/pulse-ai-cli/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+keyring = []
+dev = ["pytest>=8"]
+
+[project.scripts]
+pulse = "pulse_cli.app:app"
+
+
+[tool.hatch.build.targets.wheel]
+packages = ["pulse_cli"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["pulse_cli", "README.md", "pyproject.toml", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "W", "ARG001", "ARG002"]
+ignore = ["E501", "B008", "B023"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["B011", "ARG001", "ARG002", "F811", "B017", "E402"]

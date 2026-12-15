@@ -1,0 +1,3883 @@
+{
+  "charts result": {
+    "charts_id": "charts_id-value",
+    "exports": [
+      {
+        "format": "excel",
+        "filename": "filename-value",
+        "media_type": "media_type-value",
+        "element_id": "element_id-value",
+        "content_base64": "content_base64-value"
+      }
+    ],
+    "charts": [
+      {
+        "element_id": "element_id-value",
+        "page": 2,
+        "bbox": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "sheet": "sheet-value",
+        "range": "range-value",
+        "type": "line",
+        "title": "title-value",
+        "x_axis": {
+          "scale": "linear",
+          "title": "title-value"
+        },
+        "y_axis": {
+          "scale": "linear",
+          "title": "title-value"
+        },
+        "secondary_y_axis": {
+          "scale": "linear",
+          "title": "title-value"
+        },
+        "series": [
+          {
+            "name": "name-value",
+            "type": "line",
+            "secondary_axis": true,
+            "color": "#1a2b3c",
+            "line_style": "solid",
+            "data": [
+              [
+                "data0-value",
+                0.5
+              ]
+            ]
+          }
+        ],
+        "confidence": 0.5,
+        "warnings": [
+          {
+            "code": "code-value",
+            "message": "message-value"
+          }
+        ]
+      }
+    ],
+    "usage": {
+      "request": {
+        "pages_processed": 2,
+        "credits_used": 0.5
+      },
+      "org": {
+        "pages_processed": 2,
+        "credits_used": 0.5,
+        "credit_allowance": 0.5
+      }
+    },
+    "warnings": [
+      {
+        "code": "code-value",
+        "message": "message-value"
+      }
+    ],
+    "expires_at": "expires_at-value",
+    "history": {
+      "file_name": "file_name-value",
+      "previous_step": "previous_step-value"
+    }
+  },
+  "evals parse result": {
+    "run_id": "run_id-value",
+    "name": "name-value",
+    "eval_id": "eval_id-value",
+    "created_at": "created_at-value",
+    "completed_at": "completed_at-value",
+    "config": {
+      "model": "ultra-2",
+      "storage": {
+        "save": true,
+        "folder_id": "folder_id-value"
+      },
+      "page_range": "1-2, 4",
+      "prompt": "prompt-value",
+      "extensions": {
+        "additional_formats": [
+          "html"
+        ],
+        "footnotes": true,
+        "document_metadata": true,
+        "word_level_bounding_boxes": true,
+        "chunking": {
+          "strategies": [
+            {
+              "strategy": "semantic",
+              "max_characters": 20
+            }
+          ]
+        }
+      },
+      "enhancements": {
+        "detect": [
+          "selections"
+        ],
+        "figures": {
+          "describe": [
+            "all"
+          ],
+          "include": true,
+          "prompt": "prompt-value"
+        },
+        "refine": {
+          "modes": [
+            {
+              "mode": "tables",
+              "prompt": "prompt-value"
+            }
+          ]
+        },
+        "spreadsheet": {
+          "include_hidden": [
+            "rows"
+          ],
+          "trim_empty": [
+            "rows"
+          ],
+          "raw_values": true,
+          "cell_formatting": true
+        }
+      }
+    },
+    "overall": 0.5,
+    "scores": {
+      "words": 0.5,
+      "layout": 0.5,
+      "tables": 0.5,
+      "structure": 0.5,
+      "text_styles": 0.5,
+      "formulas": 0.5,
+      "numbers": 0.5,
+      "checkboxes": 0.5,
+      "paragraphs": 0.5
+    },
+    "documents": [
+      {
+        "document_id": "document_id-value",
+        "parse_id": "parse_id-value",
+        "overall": 0.5,
+        "scores": {
+          "words": 0.5,
+          "layout": 0.5,
+          "tables": 0.5,
+          "structure": 0.5,
+          "text_styles": 0.5,
+          "formulas": 0.5,
+          "numbers": 0.5,
+          "checkboxes": 0.5,
+          "paragraphs": 0.5
+        },
+        "error": {
+          "type": "type-value",
+          "title": "title-value",
+          "status": 2,
+          "detail": "detail-value",
+          "instance": "instance-value",
+          "code": "code-value",
+          "request_id": "request_id-value",
+          "retryable": true,
+          "retry_after": 2,
+          "errors": [
+            {
+              "field": "field-value",
+              "pointer": "pointer-value",
+              "issue": "issue-value"
+            }
+          ],
+          "resource": "resource-value",
+          "reason": "reason-value",
+          "provider": "provider-value",
+          "parse_id": "parse_id-value",
+          "extract_id": "extract_id-value",
+          "split_id": "split_id-value",
+          "classify_id": "classify_id-value",
+          "tables_id": "tables_id-value",
+          "charts_id": "charts_id-value",
+          "pipeline_id": "pipeline_id-value",
+          "batch_id": "batch_id-value",
+          "filename": "filename-value",
+          "declared_type": "declared_type-value",
+          "detected": "detected-value",
+          "supported_types": [
+            "supported_types-value"
+          ],
+          "supported": [
+            "supported-value"
+          ],
+          "max_size_mb": 2,
+          "file_size_mb": 2,
+          "plan_name": "plan_name-value",
+          "pages_used": 2,
+          "page_allowance": 2,
+          "upgrade_url": "upgrade_url-value",
+          "action_required": "action_required-value",
+          "billing_info": {
+            "some_key": {
+              "first_name": {
+                "nested_key": [
+                  1,
+                  "two",
+                  null,
+                  true
+                ]
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "parse result": {
+    "markdown": "markdown-value",
+    "elements": [
+      {
+        "id": "id-value",
+        "category": "Word",
+        "confidence": 0.5,
+        "content": "content-value",
+        "selected": true,
+        "page": 2,
+        "bbox": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "sheet": "sheet-value",
+        "range": "range-value"
+      }
+    ],
+    "parse_id": "parse_id-value",
+    "platform_url": "platform_url-value",
+    "failed_pages": [
+      2
+    ],
+    "pages_succeeded": 0,
+    "pages_failed": 0,
+    "extensions": {
+      "additional_formats": {
+        "html": "html-value",
+        "xml": "xml-value",
+        "tagged_md": "tagged_md-value"
+      },
+      "footnotes": [
+        {
+          "symbol": "symbol-value",
+          "text": "text-value",
+          "footnote_element_id": "footnote_element_id-value",
+          "reference_element_ids": [
+            "reference_element_ids-value"
+          ]
+        }
+      ],
+      "document_metadata": {
+        "file": {
+          "some_key": {
+            "first_name": {
+              "nested_key": [
+                1,
+                "two",
+                null,
+                true
+              ]
+            }
+          }
+        },
+        "properties": {
+          "some_key": {
+            "first_name": {
+              "nested_key": [
+                1,
+                "two",
+                null,
+                true
+              ]
+            }
+          }
+        },
+        "structure": {
+          "some_key": {
+            "first_name": {
+              "nested_key": [
+                1,
+                "two",
+                null,
+                true
+              ]
+            }
+          }
+        },
+        "custom": {
+          "some_key": {
+            "first_name": {
+              "nested_key": [
+                1,
+                "two",
+                null,
+                true
+              ]
+            }
+          }
+        },
+        "format_specific": {
+          "some_key": {
+            "first_name": {
+              "nested_key": [
+                1,
+                "two",
+                null,
+                true
+              ]
+            }
+          }
+        }
+      },
+      "word_level_bounding_boxes": [
+        {
+          "id": "id-value",
+          "category": "Word",
+          "confidence": 0.5,
+          "content": "content-value",
+          "selected": true,
+          "page": 2,
+          "bbox": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "sheet": "sheet-value",
+          "range": "range-value"
+        }
+      ],
+      "chunking": {
+        "semantic": [
+          {
+            "id": "id-value",
+            "content": "content-value",
+            "pages": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    "usage": {
+      "request": {
+        "pages_processed": 2,
+        "credits_used": 0.5
+      },
+      "org": {
+        "pages_processed": 2,
+        "credits_used": 0.5,
+        "credit_allowance": 0.5
+      }
+    },
+    "warnings": [
+      {
+        "code": "code-value",
+        "message": "message-value"
+      }
+    ],
+    "expires_at": "expires_at-value",
+    "history": {
+      "file_name": "file_name-value",
+      "previous_step": "previous_step-value"
+    }
+  },
+  "batch status": {
+    "batch_id": "batch_id-value",
+    "summary": {
+      "queued": 2,
+      "processing": 2,
+      "completed": 2,
+      "failed": 2,
+      "canceled": 2,
+      "expired": 2,
+      "total": 2
+    },
+    "created_at": "created_at-value",
+    "status": "processing",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "batch result": [
+    {
+      "parse_id": "parse_id-value",
+      "created_at": "created_at-value",
+      "status": "completed",
+      "completed_at": "completed_at-value",
+      "expires_at": "expires_at-value",
+      "error": {
+        "type": "type-value",
+        "title": "title-value",
+        "status": 2,
+        "detail": "detail-value",
+        "instance": "instance-value",
+        "code": "code-value",
+        "request_id": "request_id-value",
+        "retryable": true,
+        "retry_after": 2,
+        "errors": [
+          {
+            "field": "field-value",
+            "pointer": "pointer-value",
+            "issue": "issue-value"
+          }
+        ],
+        "resource": "resource-value",
+        "reason": "reason-value",
+        "provider": "provider-value",
+        "parse_id": "parse_id-value",
+        "extract_id": "extract_id-value",
+        "split_id": "split_id-value",
+        "classify_id": "classify_id-value",
+        "tables_id": "tables_id-value",
+        "charts_id": "charts_id-value",
+        "pipeline_id": "pipeline_id-value",
+        "batch_id": "batch_id-value",
+        "filename": "filename-value",
+        "declared_type": "declared_type-value",
+        "detected": "detected-value",
+        "supported_types": [
+          "supported_types-value"
+        ],
+        "supported": [
+          "supported-value"
+        ],
+        "max_size_mb": 2,
+        "file_size_mb": 2,
+        "plan_name": "plan_name-value",
+        "pages_used": 2,
+        "page_allowance": 2,
+        "upgrade_url": "upgrade_url-value",
+        "action_required": "action_required-value",
+        "billing_info": {
+          "some_key": {
+            "first_name": {
+              "nested_key": [
+                1,
+                "two",
+                null,
+                true
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "evals list": {
+    "evals": [
+      {
+        "eval_id": "eval_id-value",
+        "type": "parse",
+        "name": "name-value",
+        "dataset_id": "dataset_id-value",
+        "weights": {
+          "words": 0,
+          "layout": 0,
+          "tables": 0,
+          "structure": 0,
+          "text_styles": 0,
+          "formulas": 0,
+          "numbers": 0,
+          "checkboxes": 0,
+          "paragraphs": 0
+        },
+        "created_at": "created_at-value"
+      }
+    ],
+    "has_more": true,
+    "next_cursor": "next_cursor-value"
+  },
+  "evals extract create": {
+    "eval_id": "eval_id-value",
+    "name": "name-value",
+    "dataset_id": "dataset_id-value",
+    "weights": {
+      "field_accuracy": 0
+    },
+    "created_at": "created_at-value"
+  },
+  "evals extract result": {
+    "run_id": "run_id-value",
+    "name": "name-value",
+    "eval_id": "eval_id-value",
+    "created_at": "created_at-value",
+    "completed_at": "completed_at-value",
+    "config": {
+      "page_range": "1-2, 4",
+      "prompt": "prompt-value",
+      "input_schema": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      },
+      "effort": "low",
+      "confidence": "standard",
+      "format": "all"
+    },
+    "overall": 0.5,
+    "scores": {
+      "field_accuracy": 0.5
+    },
+    "documents": [
+      {
+        "document_id": "document_id-value",
+        "parse_id": "parse_id-value",
+        "extract_id": "extract_id-value",
+        "overall": 0.5,
+        "scores": {
+          "field_accuracy": 0.5
+        },
+        "error": {
+          "type": "type-value",
+          "title": "title-value",
+          "status": 2,
+          "detail": "detail-value",
+          "instance": "instance-value",
+          "code": "code-value",
+          "request_id": "request_id-value",
+          "retryable": true,
+          "retry_after": 2,
+          "errors": [
+            {
+              "field": "field-value",
+              "pointer": "pointer-value",
+              "issue": "issue-value"
+            }
+          ],
+          "resource": "resource-value",
+          "reason": "reason-value",
+          "provider": "provider-value",
+          "parse_id": "parse_id-value",
+          "extract_id": "extract_id-value",
+          "split_id": "split_id-value",
+          "classify_id": "classify_id-value",
+          "tables_id": "tables_id-value",
+          "charts_id": "charts_id-value",
+          "pipeline_id": "pipeline_id-value",
+          "batch_id": "batch_id-value",
+          "filename": "filename-value",
+          "declared_type": "declared_type-value",
+          "detected": "detected-value",
+          "supported_types": [
+            "supported_types-value"
+          ],
+          "supported": [
+            "supported-value"
+          ],
+          "max_size_mb": 2,
+          "file_size_mb": 2,
+          "plan_name": "plan_name-value",
+          "pages_used": 2,
+          "page_allowance": 2,
+          "upgrade_url": "upgrade_url-value",
+          "action_required": "action_required-value",
+          "billing_info": {
+            "some_key": {
+              "first_name": {
+                "nested_key": [
+                  1,
+                  "two",
+                  null,
+                  true
+                ]
+              }
+            }
+          }
+        },
+        "fields": {
+          "correct": [
+            "correct-value"
+          ],
+          "wrong": [
+            {
+              "field": "field-value",
+              "expected": {
+                "first_name": {
+                  "nested_key": [
+                    1,
+                    "two",
+                    null,
+                    true
+                  ]
+                }
+              },
+              "actual": {
+                "first_name": {
+                  "nested_key": [
+                    1,
+                    "two",
+                    null,
+                    true
+                  ]
+                }
+              }
+            }
+          ],
+          "missing": [
+            {
+              "field": "field-value",
+              "expected": {
+                "first_name": {
+                  "nested_key": [
+                    1,
+                    "two",
+                    null,
+                    true
+                  ]
+                }
+              }
+            }
+          ],
+          "made_up": [
+            {
+              "field": "field-value",
+              "actual": {
+                "first_name": {
+                  "nested_key": [
+                    1,
+                    "two",
+                    null,
+                    true
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "batch run": {
+    "batch_id": "batch_id-value",
+    "created_at": "created_at-value"
+  },
+  "parse status": {
+    "parse_id": "parse_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "evals parse status": {
+    "run_id": "run_id-value",
+    "name": "name-value",
+    "summary": {
+      "total": 2,
+      "parsed": 2,
+      "ground_truth_ready": 2,
+      "graded": 2,
+      "failed": 2
+    },
+    "created_at": "created_at-value",
+    "status": "processing",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "charts status": {
+    "charts_id": "charts_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "tables status": {
+    "tables_id": "tables_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "tables result": {
+    "tables_id": "tables_id-value",
+    "tables": [
+      {
+        "source_element_ids": [
+          "source_element_ids-value"
+        ],
+        "content": {
+          "html": "html-value",
+          "json": {
+            "headers": [
+              "headers-value"
+            ],
+            "cells": [
+              [
+                {
+                  "first_name": {
+                    "nested_key": [
+                      1,
+                      "two",
+                      null,
+                      true
+                    ]
+                  }
+                }
+              ]
+            ]
+          },
+          "md": "md-value"
+        }
+      }
+    ],
+    "usage": {
+      "request": {
+        "pages_processed": 2,
+        "credits_used": 0.5
+      },
+      "org": {
+        "pages_processed": 2,
+        "credits_used": 0.5,
+        "credit_allowance": 0.5
+      }
+    },
+    "warnings": [
+      {
+        "code": "code-value",
+        "message": "message-value"
+      }
+    ],
+    "expires_at": "expires_at-value",
+    "history": {
+      "file_name": "file_name-value",
+      "previous_step": "previous_step-value"
+    }
+  },
+  "parse configs create": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "model": "ultra-2",
+      "storage": {
+        "save": true,
+        "folder_id": "folder_id-value"
+      },
+      "page_range": "1-2, 4",
+      "prompt": "prompt-value",
+      "extensions": {
+        "additional_formats": [
+          "html"
+        ],
+        "footnotes": true,
+        "document_metadata": true,
+        "word_level_bounding_boxes": true,
+        "chunking": {
+          "strategies": [
+            {
+              "strategy": "semantic",
+              "max_characters": 20
+            }
+          ]
+        }
+      },
+      "enhancements": {
+        "detect": [
+          "selections"
+        ],
+        "figures": {
+          "describe": [
+            "all"
+          ],
+          "include": true,
+          "prompt": "prompt-value"
+        },
+        "refine": {
+          "modes": [
+            {
+              "mode": "tables",
+              "prompt": "prompt-value"
+            }
+          ]
+        },
+        "spreadsheet": {
+          "include_hidden": [
+            "rows"
+          ],
+          "trim_empty": [
+            "rows"
+          ],
+          "raw_values": true,
+          "cell_formatting": true
+        }
+      }
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "parse configs list": {
+    "configs": [
+      {
+        "config_id": "config_id-value",
+        "name": "name-value",
+        "config": {
+          "model": "ultra-2",
+          "storage": {
+            "save": true,
+            "folder_id": "folder_id-value"
+          },
+          "page_range": "1-2, 4",
+          "prompt": "prompt-value",
+          "extensions": {
+            "additional_formats": [
+              "html"
+            ],
+            "footnotes": true,
+            "document_metadata": true,
+            "word_level_bounding_boxes": true,
+            "chunking": {
+              "strategies": [
+                {
+                  "strategy": "semantic",
+                  "max_characters": 20
+                }
+              ]
+            }
+          },
+          "enhancements": {
+            "detect": [
+              "selections"
+            ],
+            "figures": {
+              "describe": [
+                "all"
+              ],
+              "include": true,
+              "prompt": "prompt-value"
+            },
+            "refine": {
+              "modes": [
+                {
+                  "mode": "tables",
+                  "prompt": "prompt-value"
+                }
+              ]
+            },
+            "spreadsheet": {
+              "include_hidden": [
+                "rows"
+              ],
+              "trim_empty": [
+                "rows"
+              ],
+              "raw_values": true,
+              "cell_formatting": true
+            }
+          }
+        },
+        "created_at": "created_at-value",
+        "updated_at": "updated_at-value",
+        "created_by": {
+          "type": "member",
+          "member_id": "member_id-value"
+        },
+        "etag": "etag-value"
+      }
+    ]
+  },
+  "parse configs delete-all": null,
+  "parse configs get": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "model": "ultra-2",
+      "storage": {
+        "save": true,
+        "folder_id": "folder_id-value"
+      },
+      "page_range": "1-2, 4",
+      "prompt": "prompt-value",
+      "extensions": {
+        "additional_formats": [
+          "html"
+        ],
+        "footnotes": true,
+        "document_metadata": true,
+        "word_level_bounding_boxes": true,
+        "chunking": {
+          "strategies": [
+            {
+              "strategy": "semantic",
+              "max_characters": 20
+            }
+          ]
+        }
+      },
+      "enhancements": {
+        "detect": [
+          "selections"
+        ],
+        "figures": {
+          "describe": [
+            "all"
+          ],
+          "include": true,
+          "prompt": "prompt-value"
+        },
+        "refine": {
+          "modes": [
+            {
+              "mode": "tables",
+              "prompt": "prompt-value"
+            }
+          ]
+        },
+        "spreadsheet": {
+          "include_hidden": [
+            "rows"
+          ],
+          "trim_empty": [
+            "rows"
+          ],
+          "raw_values": true,
+          "cell_formatting": true
+        }
+      }
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "parse configs update": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "model": "ultra-2",
+      "storage": {
+        "save": true,
+        "folder_id": "folder_id-value"
+      },
+      "page_range": "1-2, 4",
+      "prompt": "prompt-value",
+      "extensions": {
+        "additional_formats": [
+          "html"
+        ],
+        "footnotes": true,
+        "document_metadata": true,
+        "word_level_bounding_boxes": true,
+        "chunking": {
+          "strategies": [
+            {
+              "strategy": "semantic",
+              "max_characters": 20
+            }
+          ]
+        }
+      },
+      "enhancements": {
+        "detect": [
+          "selections"
+        ],
+        "figures": {
+          "describe": [
+            "all"
+          ],
+          "include": true,
+          "prompt": "prompt-value"
+        },
+        "refine": {
+          "modes": [
+            {
+              "mode": "tables",
+              "prompt": "prompt-value"
+            }
+          ]
+        },
+        "spreadsheet": {
+          "include_hidden": [
+            "rows"
+          ],
+          "trim_empty": [
+            "rows"
+          ],
+          "raw_values": true,
+          "cell_formatting": true
+        }
+      }
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "parse configs delete": {
+    "config_id": "config_id-value",
+    "deleted_at": "deleted_at-value"
+  },
+  "extract configs create": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "page_range": "1-2, 4",
+      "prompt": "prompt-value",
+      "input_schema": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      },
+      "effort": "low",
+      "confidence": "standard",
+      "format": "all"
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "extract configs list": {
+    "configs": [
+      {
+        "config_id": "config_id-value",
+        "name": "name-value",
+        "config": {
+          "page_range": "1-2, 4",
+          "prompt": "prompt-value",
+          "input_schema": {
+            "some_key": {
+              "first_name": {
+                "nested_key": [
+                  1,
+                  "two",
+                  null,
+                  true
+                ]
+              }
+            }
+          },
+          "effort": "low",
+          "confidence": "standard",
+          "format": "all"
+        },
+        "created_at": "created_at-value",
+        "updated_at": "updated_at-value",
+        "created_by": {
+          "type": "member",
+          "member_id": "member_id-value"
+        },
+        "etag": "etag-value"
+      }
+    ]
+  },
+  "extract configs delete-all": null,
+  "extract configs get": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "page_range": "1-2, 4",
+      "prompt": "prompt-value",
+      "input_schema": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      },
+      "effort": "low",
+      "confidence": "standard",
+      "format": "all"
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "extract configs update": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "page_range": "1-2, 4",
+      "prompt": "prompt-value",
+      "input_schema": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      },
+      "effort": "low",
+      "confidence": "standard",
+      "format": "all"
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "extract configs delete": {
+    "config_id": "config_id-value",
+    "deleted_at": "deleted_at-value"
+  },
+  "split configs create": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "topics": [
+        {
+          "name": "name-value",
+          "description": "description-value"
+        }
+      ],
+      "effort": "low"
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "split configs list": {
+    "configs": [
+      {
+        "config_id": "config_id-value",
+        "name": "name-value",
+        "config": {
+          "topics": [
+            {
+              "name": "name-value",
+              "description": "description-value"
+            }
+          ],
+          "effort": "low"
+        },
+        "created_at": "created_at-value",
+        "updated_at": "updated_at-value",
+        "created_by": {
+          "type": "member",
+          "member_id": "member_id-value"
+        },
+        "etag": "etag-value"
+      }
+    ]
+  },
+  "split configs delete-all": null,
+  "split configs get": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "topics": [
+        {
+          "name": "name-value",
+          "description": "description-value"
+        }
+      ],
+      "effort": "low"
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "split configs update": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "topics": [
+        {
+          "name": "name-value",
+          "description": "description-value"
+        }
+      ],
+      "effort": "low"
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "split configs delete": {
+    "config_id": "config_id-value",
+    "deleted_at": "deleted_at-value"
+  },
+  "classify configs create": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "page_range": "1-2, 4",
+      "classifications": [
+        {
+          "name": "name-value",
+          "description": "description-value"
+        }
+      ]
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "classify configs list": {
+    "configs": [
+      {
+        "config_id": "config_id-value",
+        "name": "name-value",
+        "config": {
+          "page_range": "1-2, 4",
+          "classifications": [
+            {
+              "name": "name-value",
+              "description": "description-value"
+            }
+          ]
+        },
+        "created_at": "created_at-value",
+        "updated_at": "updated_at-value",
+        "created_by": {
+          "type": "member",
+          "member_id": "member_id-value"
+        },
+        "etag": "etag-value"
+      }
+    ]
+  },
+  "classify configs delete-all": null,
+  "classify configs get": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "page_range": "1-2, 4",
+      "classifications": [
+        {
+          "name": "name-value",
+          "description": "description-value"
+        }
+      ]
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "classify configs update": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "page_range": "1-2, 4",
+      "classifications": [
+        {
+          "name": "name-value",
+          "description": "description-value"
+        }
+      ]
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "classify configs delete": {
+    "config_id": "config_id-value",
+    "deleted_at": "deleted_at-value"
+  },
+  "tables configs create": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "format": "all",
+      "page_range": "1-2, 4",
+      "effort": "low"
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "tables configs list": {
+    "configs": [
+      {
+        "config_id": "config_id-value",
+        "name": "name-value",
+        "config": {
+          "format": "all",
+          "page_range": "1-2, 4",
+          "effort": "low"
+        },
+        "created_at": "created_at-value",
+        "updated_at": "updated_at-value",
+        "created_by": {
+          "type": "member",
+          "member_id": "member_id-value"
+        },
+        "etag": "etag-value"
+      }
+    ]
+  },
+  "tables configs delete-all": null,
+  "tables configs get": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "format": "all",
+      "page_range": "1-2, 4",
+      "effort": "low"
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "tables configs update": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "format": "all",
+      "page_range": "1-2, 4",
+      "effort": "low"
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "tables configs delete": {
+    "config_id": "config_id-value",
+    "deleted_at": "deleted_at-value"
+  },
+  "charts configs create": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "page_range": "1-2, 4",
+      "data_points": 2,
+      "export_formats": "all",
+      "enhancements": {
+        "zoom": true
+      }
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "charts configs list": {
+    "configs": [
+      {
+        "config_id": "config_id-value",
+        "name": "name-value",
+        "config": {
+          "page_range": "1-2, 4",
+          "data_points": 2,
+          "export_formats": "all",
+          "enhancements": {
+            "zoom": true
+          }
+        },
+        "created_at": "created_at-value",
+        "updated_at": "updated_at-value",
+        "created_by": {
+          "type": "member",
+          "member_id": "member_id-value"
+        },
+        "etag": "etag-value"
+      }
+    ]
+  },
+  "charts configs delete-all": null,
+  "charts configs get": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "page_range": "1-2, 4",
+      "data_points": 2,
+      "export_formats": "all",
+      "enhancements": {
+        "zoom": true
+      }
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "charts configs update": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "page_range": "1-2, 4",
+      "data_points": 2,
+      "export_formats": "all",
+      "enhancements": {
+        "zoom": true
+      }
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "charts configs delete": {
+    "config_id": "config_id-value",
+    "deleted_at": "deleted_at-value"
+  },
+  "pipeline configs create": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "step": {
+        "type": "parse",
+        "config": {
+          "model": "ultra-2",
+          "storage": {
+            "save": true,
+            "folder_id": "folder_id-value"
+          },
+          "page_range": "1-2, 4",
+          "prompt": "prompt-value",
+          "extensions": {
+            "additional_formats": [
+              "html"
+            ],
+            "footnotes": true,
+            "document_metadata": true,
+            "word_level_bounding_boxes": true,
+            "chunking": {
+              "strategies": [
+                {
+                  "strategy": "semantic",
+                  "max_characters": 20
+                }
+              ]
+            }
+          },
+          "enhancements": {
+            "detect": [
+              "selections"
+            ],
+            "figures": {
+              "describe": [
+                "all"
+              ],
+              "include": true,
+              "prompt": "prompt-value"
+            },
+            "refine": {
+              "modes": [
+                {
+                  "mode": "tables",
+                  "prompt": "prompt-value"
+                }
+              ]
+            },
+            "spreadsheet": {
+              "include_hidden": [
+                "rows"
+              ],
+              "trim_empty": [
+                "rows"
+              ],
+              "raw_values": true,
+              "cell_formatting": true
+            }
+          }
+        }
+      },
+      "children": [
+        {
+          "type": "extract",
+          "config": {
+            "page_range": "1-2, 4",
+            "prompt": "prompt-value",
+            "input_schema": {
+              "some_key": {
+                "first_name": {
+                  "nested_key": [
+                    1,
+                    "two",
+                    null,
+                    true
+                  ]
+                }
+              }
+            },
+            "effort": "low",
+            "confidence": "standard",
+            "format": "all"
+          }
+        }
+      ]
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "pipeline configs list": {
+    "configs": [
+      {
+        "config_id": "config_id-value",
+        "name": "name-value",
+        "config": {
+          "step": {
+            "type": "parse",
+            "config": {
+              "model": "ultra-2",
+              "storage": {
+                "save": true,
+                "folder_id": "folder_id-value"
+              },
+              "page_range": "1-2, 4",
+              "prompt": "prompt-value",
+              "extensions": {
+                "additional_formats": [
+                  "html"
+                ],
+                "footnotes": true,
+                "document_metadata": true,
+                "word_level_bounding_boxes": true,
+                "chunking": {
+                  "strategies": [
+                    {
+                      "strategy": "semantic",
+                      "max_characters": 20
+                    }
+                  ]
+                }
+              },
+              "enhancements": {
+                "detect": [
+                  "selections"
+                ],
+                "figures": {
+                  "describe": [
+                    "all"
+                  ],
+                  "include": true,
+                  "prompt": "prompt-value"
+                },
+                "refine": {
+                  "modes": [
+                    {
+                      "mode": "tables",
+                      "prompt": "prompt-value"
+                    }
+                  ]
+                },
+                "spreadsheet": {
+                  "include_hidden": [
+                    "rows"
+                  ],
+                  "trim_empty": [
+                    "rows"
+                  ],
+                  "raw_values": true,
+                  "cell_formatting": true
+                }
+              }
+            }
+          },
+          "children": [
+            {
+              "type": "extract",
+              "config": {
+                "page_range": "1-2, 4",
+                "prompt": "prompt-value",
+                "input_schema": {
+                  "some_key": {
+                    "first_name": {
+                      "nested_key": [
+                        1,
+                        "two",
+                        null,
+                        true
+                      ]
+                    }
+                  }
+                },
+                "effort": "low",
+                "confidence": "standard",
+                "format": "all"
+              }
+            }
+          ]
+        },
+        "created_at": "created_at-value",
+        "updated_at": "updated_at-value",
+        "created_by": {
+          "type": "member",
+          "member_id": "member_id-value"
+        },
+        "etag": "etag-value"
+      }
+    ]
+  },
+  "pipeline configs delete-all": null,
+  "pipeline configs get": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "step": {
+        "type": "parse",
+        "config": {
+          "model": "ultra-2",
+          "storage": {
+            "save": true,
+            "folder_id": "folder_id-value"
+          },
+          "page_range": "1-2, 4",
+          "prompt": "prompt-value",
+          "extensions": {
+            "additional_formats": [
+              "html"
+            ],
+            "footnotes": true,
+            "document_metadata": true,
+            "word_level_bounding_boxes": true,
+            "chunking": {
+              "strategies": [
+                {
+                  "strategy": "semantic",
+                  "max_characters": 20
+                }
+              ]
+            }
+          },
+          "enhancements": {
+            "detect": [
+              "selections"
+            ],
+            "figures": {
+              "describe": [
+                "all"
+              ],
+              "include": true,
+              "prompt": "prompt-value"
+            },
+            "refine": {
+              "modes": [
+                {
+                  "mode": "tables",
+                  "prompt": "prompt-value"
+                }
+              ]
+            },
+            "spreadsheet": {
+              "include_hidden": [
+                "rows"
+              ],
+              "trim_empty": [
+                "rows"
+              ],
+              "raw_values": true,
+              "cell_formatting": true
+            }
+          }
+        }
+      },
+      "children": [
+        {
+          "type": "extract",
+          "config": {
+            "page_range": "1-2, 4",
+            "prompt": "prompt-value",
+            "input_schema": {
+              "some_key": {
+                "first_name": {
+                  "nested_key": [
+                    1,
+                    "two",
+                    null,
+                    true
+                  ]
+                }
+              }
+            },
+            "effort": "low",
+            "confidence": "standard",
+            "format": "all"
+          }
+        }
+      ]
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "pipeline configs update": {
+    "config_id": "config_id-value",
+    "name": "name-value",
+    "config": {
+      "step": {
+        "type": "parse",
+        "config": {
+          "model": "ultra-2",
+          "storage": {
+            "save": true,
+            "folder_id": "folder_id-value"
+          },
+          "page_range": "1-2, 4",
+          "prompt": "prompt-value",
+          "extensions": {
+            "additional_formats": [
+              "html"
+            ],
+            "footnotes": true,
+            "document_metadata": true,
+            "word_level_bounding_boxes": true,
+            "chunking": {
+              "strategies": [
+                {
+                  "strategy": "semantic",
+                  "max_characters": 20
+                }
+              ]
+            }
+          },
+          "enhancements": {
+            "detect": [
+              "selections"
+            ],
+            "figures": {
+              "describe": [
+                "all"
+              ],
+              "include": true,
+              "prompt": "prompt-value"
+            },
+            "refine": {
+              "modes": [
+                {
+                  "mode": "tables",
+                  "prompt": "prompt-value"
+                }
+              ]
+            },
+            "spreadsheet": {
+              "include_hidden": [
+                "rows"
+              ],
+              "trim_empty": [
+                "rows"
+              ],
+              "raw_values": true,
+              "cell_formatting": true
+            }
+          }
+        }
+      },
+      "children": [
+        {
+          "type": "extract",
+          "config": {
+            "page_range": "1-2, 4",
+            "prompt": "prompt-value",
+            "input_schema": {
+              "some_key": {
+                "first_name": {
+                  "nested_key": [
+                    1,
+                    "two",
+                    null,
+                    true
+                  ]
+                }
+              }
+            },
+            "effort": "low",
+            "confidence": "standard",
+            "format": "all"
+          }
+        }
+      ]
+    },
+    "created_at": "created_at-value",
+    "updated_at": "updated_at-value",
+    "created_by": {
+      "type": "member",
+      "member_id": "member_id-value"
+    },
+    "etag": "etag-value"
+  },
+  "pipeline configs delete": {
+    "config_id": "config_id-value",
+    "deleted_at": "deleted_at-value"
+  },
+  "parse run": {
+    "parse_id": "parse_id-value",
+    "created_at": "created_at-value"
+  },
+  "parse cancel": {
+    "parse_id": "parse_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "classify run": {
+    "classify_id": "classify_id-value",
+    "created_at": "created_at-value"
+  },
+  "classify status": {
+    "classify_id": "classify_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "classify cancel": {
+    "classify_id": "classify_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "classify result": {
+    "classification": "classification-value",
+    "classify_id": "classify_id-value",
+    "confidence": 0.5,
+    "usage": {
+      "request": {
+        "pages_processed": 2,
+        "credits_used": 0.5
+      },
+      "org": {
+        "pages_processed": 2,
+        "credits_used": 0.5,
+        "credit_allowance": 0.5
+      }
+    },
+    "warnings": [
+      {
+        "code": "code-value",
+        "message": "message-value"
+      }
+    ],
+    "expires_at": "expires_at-value",
+    "history": {
+      "file_name": "file_name-value",
+      "previous_step": "previous_step-value"
+    }
+  },
+  "extract run": {
+    "extract_id": "extract_id-value",
+    "created_at": "created_at-value"
+  },
+  "extract status": {
+    "extract_id": "extract_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "extract cancel": {
+    "extract_id": "extract_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "extract result": {
+    "extract_id": "extract_id-value",
+    "extraction": {
+      "enriched": {
+        "some_key": {
+          "some_key": {
+            "value": {
+              "first_name": {
+                "nested_key": [
+                  1,
+                  "two",
+                  null,
+                  true
+                ]
+              }
+            },
+            "citation": [
+              {
+                "element_id": "element_id-value",
+                "sub_element_id": "sub_element_id-value"
+              }
+            ],
+            "confidence": 0.5
+          }
+        }
+      },
+      "raw": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    },
+    "usage": {
+      "request": {
+        "pages_processed": 2,
+        "credits_used": 0.5
+      },
+      "org": {
+        "pages_processed": 2,
+        "credits_used": 0.5,
+        "credit_allowance": 0.5
+      }
+    },
+    "warnings": [
+      {
+        "code": "code-value",
+        "message": "message-value"
+      }
+    ],
+    "expires_at": "expires_at-value",
+    "history": {
+      "file_name": "file_name-value",
+      "previous_step": "previous_step-value"
+    }
+  },
+  "split run": {
+    "split_id": "split_id-value",
+    "created_at": "created_at-value"
+  },
+  "split status": {
+    "split_id": "split_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "split cancel": {
+    "split_id": "split_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "split result": {
+    "split_id": "split_id-value",
+    "topics": [
+      {
+        "name": "name-value",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "usage": {
+      "request": {
+        "pages_processed": 2,
+        "credits_used": 0.5
+      },
+      "org": {
+        "pages_processed": 2,
+        "credits_used": 0.5,
+        "credit_allowance": 0.5
+      }
+    },
+    "warnings": [
+      {
+        "code": "code-value",
+        "message": "message-value"
+      }
+    ],
+    "expires_at": "expires_at-value",
+    "history": {
+      "file_name": "file_name-value",
+      "previous_step": "previous_step-value"
+    }
+  },
+  "tables run": {
+    "tables_id": "tables_id-value",
+    "created_at": "created_at-value"
+  },
+  "tables cancel": {
+    "tables_id": "tables_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "batch cancel": {
+    "batch_id": "batch_id-value",
+    "summary": {
+      "queued": 2,
+      "processing": 2,
+      "completed": 2,
+      "failed": 2,
+      "canceled": 2,
+      "expired": 2,
+      "total": 2
+    },
+    "created_at": "created_at-value",
+    "status": "processing",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "charts run": {
+    "charts_id": "charts_id-value",
+    "created_at": "created_at-value"
+  },
+  "charts cancel": {
+    "charts_id": "charts_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "pipeline run": {
+    "pipeline_id": "pipeline_id-value",
+    "created_at": "created_at-value"
+  },
+  "pipeline status": {
+    "pipeline_id": "pipeline_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "pipeline cancel": {
+    "pipeline_id": "pipeline_id-value",
+    "created_at": "created_at-value",
+    "status": "queued",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "pipeline result": {
+    "pipeline_id": "pipeline_id-value",
+    "step": {
+      "type": "parse",
+      "parse_id": "parse_id-value",
+      "created_at": "created_at-value",
+      "status": "queued",
+      "completed_at": "completed_at-value",
+      "expires_at": "expires_at-value",
+      "error": {
+        "type": "type-value",
+        "title": "title-value",
+        "status": 2,
+        "detail": "detail-value",
+        "instance": "instance-value",
+        "code": "code-value",
+        "request_id": "request_id-value",
+        "retryable": true,
+        "retry_after": 2,
+        "errors": [
+          {
+            "field": "field-value",
+            "pointer": "pointer-value",
+            "issue": "issue-value"
+          }
+        ],
+        "resource": "resource-value",
+        "reason": "reason-value",
+        "provider": "provider-value",
+        "parse_id": "parse_id-value",
+        "extract_id": "extract_id-value",
+        "split_id": "split_id-value",
+        "classify_id": "classify_id-value",
+        "tables_id": "tables_id-value",
+        "charts_id": "charts_id-value",
+        "pipeline_id": "pipeline_id-value",
+        "batch_id": "batch_id-value",
+        "filename": "filename-value",
+        "declared_type": "declared_type-value",
+        "detected": "detected-value",
+        "supported_types": [
+          "supported_types-value"
+        ],
+        "supported": [
+          "supported-value"
+        ],
+        "max_size_mb": 2,
+        "file_size_mb": 2,
+        "plan_name": "plan_name-value",
+        "pages_used": 2,
+        "page_allowance": 2,
+        "upgrade_url": "upgrade_url-value",
+        "action_required": "action_required-value",
+        "billing_info": {
+          "some_key": {
+            "first_name": {
+              "nested_key": [
+                1,
+                "two",
+                null,
+                true
+              ]
+            }
+          }
+        }
+      }
+    },
+    "children": [
+      {
+        "type": "extract",
+        "extract_id": "extract_id-value",
+        "created_at": "created_at-value",
+        "status": "queued",
+        "completed_at": "completed_at-value",
+        "expires_at": "expires_at-value",
+        "error": {
+          "type": "type-value",
+          "title": "title-value",
+          "status": 2,
+          "detail": "detail-value",
+          "instance": "instance-value",
+          "code": "code-value",
+          "request_id": "request_id-value",
+          "retryable": true,
+          "retry_after": 2,
+          "errors": [
+            {
+              "field": "field-value",
+              "pointer": "pointer-value",
+              "issue": "issue-value"
+            }
+          ],
+          "resource": "resource-value",
+          "reason": "reason-value",
+          "provider": "provider-value",
+          "parse_id": "parse_id-value",
+          "extract_id": "extract_id-value",
+          "split_id": "split_id-value",
+          "classify_id": "classify_id-value",
+          "tables_id": "tables_id-value",
+          "charts_id": "charts_id-value",
+          "pipeline_id": "pipeline_id-value",
+          "batch_id": "batch_id-value",
+          "filename": "filename-value",
+          "declared_type": "declared_type-value",
+          "detected": "detected-value",
+          "supported_types": [
+            "supported_types-value"
+          ],
+          "supported": [
+            "supported-value"
+          ],
+          "max_size_mb": 2,
+          "file_size_mb": 2,
+          "plan_name": "plan_name-value",
+          "pages_used": 2,
+          "page_allowance": 2,
+          "upgrade_url": "upgrade_url-value",
+          "action_required": "action_required-value",
+          "billing_info": {
+            "some_key": {
+              "first_name": {
+                "nested_key": [
+                  1,
+                  "two",
+                  null,
+                  true
+                ]
+              }
+            }
+          }
+        }
+      }
+    ],
+    "usage": {
+      "request": {
+        "pages_processed": 2,
+        "credits_used": 0.5
+      },
+      "org": {
+        "pages_processed": 2,
+        "credits_used": 0.5,
+        "credit_allowance": 0.5
+      }
+    },
+    "warnings": [
+      {
+        "code": "code-value",
+        "message": "message-value"
+      }
+    ],
+    "expires_at": "expires_at-value",
+    "history": {
+      "file_name": "file_name-value",
+      "previous_step": "previous_step-value"
+    }
+  },
+  "usage": {
+    "org": {
+      "pages_processed": 2,
+      "credits_used": 0.5,
+      "credit_allowance": 0.5
+    }
+  },
+  "webhook create": {
+    "webhook_id": "webhook_id-value",
+    "url": "url-value",
+    "events": [
+      "parse.queued"
+    ],
+    "events_from": {
+      "parse.queued": "events_from-value"
+    },
+    "enabled": true,
+    "disabled_reason": "delivery_failures",
+    "header_names": [
+      "header_names-value"
+    ],
+    "created_at": "created_at-value",
+    "secret": "secret-value",
+    "ping": {
+      "delivered": true,
+      "failure": "timeout"
+    }
+  },
+  "webhook list": {
+    "webhooks": [
+      {
+        "webhook_id": "webhook_id-value",
+        "url": "url-value",
+        "events": [
+          "parse.queued"
+        ],
+        "events_from": {
+          "parse.queued": "events_from-value"
+        },
+        "enabled": true,
+        "disabled_reason": "delivery_failures",
+        "header_names": [
+          "header_names-value"
+        ],
+        "created_at": "created_at-value",
+        "description": "description-value"
+      }
+    ]
+  },
+  "webhook get": {
+    "webhook_id": "webhook_id-value",
+    "url": "url-value",
+    "events": [
+      "parse.queued"
+    ],
+    "events_from": {
+      "parse.queued": "events_from-value"
+    },
+    "enabled": true,
+    "disabled_reason": "delivery_failures",
+    "header_names": [
+      "header_names-value"
+    ],
+    "created_at": "created_at-value",
+    "description": "description-value"
+  },
+  "webhook update": {
+    "webhook_id": "webhook_id-value",
+    "url": "url-value",
+    "events": [
+      "parse.queued"
+    ],
+    "events_from": {
+      "parse.queued": "events_from-value"
+    },
+    "enabled": true,
+    "disabled_reason": "delivery_failures",
+    "header_names": [
+      "header_names-value"
+    ],
+    "created_at": "created_at-value",
+    "description": "description-value"
+  },
+  "webhook delete": {
+    "webhook_id": "webhook_id-value",
+    "deleted_at": "deleted_at-value"
+  },
+  "webhook rotate": {
+    "webhook_id": "webhook_id-value",
+    "secret": "secret-value",
+    "previous_secret_expires_at": "previous_secret_expires_at-value"
+  },
+  "webhook ping": {
+    "delivered": true,
+    "failure": "timeout"
+  },
+  "settings org get": {
+    "name": "name-value",
+    "address": "address-value",
+    "default_api_version": "1"
+  },
+  "evals parse dataset create": {
+    "dataset_id": "dataset_id-value",
+    "name": "name-value",
+    "documents": [
+      {
+        "document_id": "document_id-value",
+        "file_url": "file_url-value",
+        "ground_truth_url": "ground_truth_url-value"
+      }
+    ],
+    "created_at": "created_at-value"
+  },
+  "evals parse dataset get": {
+    "dataset_id": "dataset_id-value",
+    "name": "name-value",
+    "documents": [
+      {
+        "document_id": "document_id-value",
+        "file_url": "file_url-value",
+        "ground_truth_url": "ground_truth_url-value"
+      }
+    ],
+    "created_at": "created_at-value"
+  },
+  "evals parse dataset delete": {
+    "dataset_id": "dataset_id-value",
+    "deleted_at": "deleted_at-value"
+  },
+  "evals parse create": {
+    "eval_id": "eval_id-value",
+    "name": "name-value",
+    "dataset_id": "dataset_id-value",
+    "weights": {
+      "words": 0,
+      "layout": 0,
+      "tables": 0,
+      "structure": 0,
+      "text_styles": 0,
+      "formulas": 0,
+      "numbers": 0,
+      "checkboxes": 0,
+      "paragraphs": 0
+    },
+    "created_at": "created_at-value"
+  },
+  "evals parse get": {
+    "eval_id": "eval_id-value",
+    "name": "name-value",
+    "dataset_id": "dataset_id-value",
+    "weights": {
+      "words": 0,
+      "layout": 0,
+      "tables": 0,
+      "structure": 0,
+      "text_styles": 0,
+      "formulas": 0,
+      "numbers": 0,
+      "checkboxes": 0,
+      "paragraphs": 0
+    },
+    "created_at": "created_at-value"
+  },
+  "evals parse run": {
+    "run_id": "run_id-value",
+    "created_at": "created_at-value"
+  },
+  "evals parse cancel": {
+    "run_id": "run_id-value",
+    "name": "name-value",
+    "summary": {
+      "total": 2,
+      "parsed": 2,
+      "ground_truth_ready": 2,
+      "graded": 2,
+      "failed": 2
+    },
+    "created_at": "created_at-value",
+    "status": "processing",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "evals parse runs": {
+    "runs": [
+      {
+        "run_id": "run_id-value",
+        "name": "name-value",
+        "status": "processing",
+        "overall": 0.5,
+        "created_at": "created_at-value",
+        "completed_at": "completed_at-value"
+      }
+    ],
+    "has_more": true,
+    "next_cursor": "next_cursor-value"
+  },
+  "evals extract dataset create": {
+    "dataset_id": "dataset_id-value",
+    "name": "name-value",
+    "parse_config": {
+      "model": "ultra-2",
+      "storage": {
+        "save": true,
+        "folder_id": "folder_id-value"
+      },
+      "page_range": "1-2, 4",
+      "prompt": "prompt-value",
+      "extensions": {
+        "additional_formats": [
+          "html"
+        ],
+        "footnotes": true,
+        "document_metadata": true,
+        "word_level_bounding_boxes": true,
+        "chunking": {
+          "strategies": [
+            {
+              "strategy": "semantic",
+              "max_characters": 20
+            }
+          ]
+        }
+      },
+      "enhancements": {
+        "detect": [
+          "selections"
+        ],
+        "figures": {
+          "describe": [
+            "all"
+          ],
+          "include": true,
+          "prompt": "prompt-value"
+        },
+        "refine": {
+          "modes": [
+            {
+              "mode": "tables",
+              "prompt": "prompt-value"
+            }
+          ]
+        },
+        "spreadsheet": {
+          "include_hidden": [
+            "rows"
+          ],
+          "trim_empty": [
+            "rows"
+          ],
+          "raw_values": true,
+          "cell_formatting": true
+        }
+      }
+    },
+    "input_schema": {
+      "some_key": {
+        "first_name": {
+          "nested_key": [
+            1,
+            "two",
+            null,
+            true
+          ]
+        }
+      }
+    },
+    "documents": [
+      {
+        "document_id": "document_id-value",
+        "file_url": "file_url-value",
+        "ground_truth_url": "ground_truth_url-value"
+      }
+    ],
+    "created_at": "created_at-value",
+    "copied_from": {
+      "dataset_id": "dataset_id-value",
+      "corrections": 2
+    }
+  },
+  "evals extract dataset get": {
+    "dataset_id": "dataset_id-value",
+    "name": "name-value",
+    "parse_config": {
+      "model": "ultra-2",
+      "storage": {
+        "save": true,
+        "folder_id": "folder_id-value"
+      },
+      "page_range": "1-2, 4",
+      "prompt": "prompt-value",
+      "extensions": {
+        "additional_formats": [
+          "html"
+        ],
+        "footnotes": true,
+        "document_metadata": true,
+        "word_level_bounding_boxes": true,
+        "chunking": {
+          "strategies": [
+            {
+              "strategy": "semantic",
+              "max_characters": 20
+            }
+          ]
+        }
+      },
+      "enhancements": {
+        "detect": [
+          "selections"
+        ],
+        "figures": {
+          "describe": [
+            "all"
+          ],
+          "include": true,
+          "prompt": "prompt-value"
+        },
+        "refine": {
+          "modes": [
+            {
+              "mode": "tables",
+              "prompt": "prompt-value"
+            }
+          ]
+        },
+        "spreadsheet": {
+          "include_hidden": [
+            "rows"
+          ],
+          "trim_empty": [
+            "rows"
+          ],
+          "raw_values": true,
+          "cell_formatting": true
+        }
+      }
+    },
+    "input_schema": {
+      "some_key": {
+        "first_name": {
+          "nested_key": [
+            1,
+            "two",
+            null,
+            true
+          ]
+        }
+      }
+    },
+    "documents": [
+      {
+        "document_id": "document_id-value",
+        "file_url": "file_url-value",
+        "ground_truth_url": "ground_truth_url-value"
+      }
+    ],
+    "created_at": "created_at-value",
+    "copied_from": {
+      "dataset_id": "dataset_id-value",
+      "corrections": 2
+    }
+  },
+  "evals extract dataset delete": {
+    "dataset_id": "dataset_id-value",
+    "deleted_at": "deleted_at-value"
+  },
+  "evals extract get": {
+    "eval_id": "eval_id-value",
+    "name": "name-value",
+    "dataset_id": "dataset_id-value",
+    "weights": {
+      "field_accuracy": 0
+    },
+    "created_at": "created_at-value"
+  },
+  "evals extract run": {
+    "run_id": "run_id-value",
+    "created_at": "created_at-value"
+  },
+  "evals extract status": {
+    "run_id": "run_id-value",
+    "name": "name-value",
+    "summary": {
+      "total": 2,
+      "parsed": 2,
+      "extracted": 2,
+      "graded": 2,
+      "failed": 2
+    },
+    "created_at": "created_at-value",
+    "status": "processing",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "evals extract cancel": {
+    "run_id": "run_id-value",
+    "name": "name-value",
+    "summary": {
+      "total": 2,
+      "parsed": 2,
+      "extracted": 2,
+      "graded": 2,
+      "failed": 2
+    },
+    "created_at": "created_at-value",
+    "status": "processing",
+    "completed_at": "completed_at-value",
+    "expires_at": "expires_at-value",
+    "error": {
+      "type": "type-value",
+      "title": "title-value",
+      "status": 2,
+      "detail": "detail-value",
+      "instance": "instance-value",
+      "code": "code-value",
+      "request_id": "request_id-value",
+      "retryable": true,
+      "retry_after": 2,
+      "errors": [
+        {
+          "field": "field-value",
+          "pointer": "pointer-value",
+          "issue": "issue-value"
+        }
+      ],
+      "resource": "resource-value",
+      "reason": "reason-value",
+      "provider": "provider-value",
+      "parse_id": "parse_id-value",
+      "extract_id": "extract_id-value",
+      "split_id": "split_id-value",
+      "classify_id": "classify_id-value",
+      "tables_id": "tables_id-value",
+      "charts_id": "charts_id-value",
+      "pipeline_id": "pipeline_id-value",
+      "batch_id": "batch_id-value",
+      "filename": "filename-value",
+      "declared_type": "declared_type-value",
+      "detected": "detected-value",
+      "supported_types": [
+        "supported_types-value"
+      ],
+      "supported": [
+        "supported-value"
+      ],
+      "max_size_mb": 2,
+      "file_size_mb": 2,
+      "plan_name": "plan_name-value",
+      "pages_used": 2,
+      "page_allowance": 2,
+      "upgrade_url": "upgrade_url-value",
+      "action_required": "action_required-value",
+      "billing_info": {
+        "some_key": {
+          "first_name": {
+            "nested_key": [
+              1,
+              "two",
+              null,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "evals extract runs": {
+    "runs": [
+      {
+        "run_id": "run_id-value",
+        "name": "name-value",
+        "status": "processing",
+        "overall": 0.5,
+        "created_at": "created_at-value",
+        "completed_at": "completed_at-value"
+      }
+    ],
+    "has_more": true,
+    "next_cursor": "next_cursor-value"
+  },
+  "evals datasets list": {
+    "datasets": [
+      {
+        "dataset_id": "dataset_id-value",
+        "type": "parse",
+        "name": "name-value",
+        "created_at": "created_at-value",
+        "copied_from": {
+          "dataset_id": "dataset_id-value",
+          "corrections": 2
+        },
+        "created_by": {
+          "type": "member",
+          "member_id": "member_id-value"
+        }
+      }
+    ],
+    "has_more": true,
+    "next_cursor": "next_cursor-value"
+  }
+}
