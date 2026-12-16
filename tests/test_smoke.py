@@ -692,7 +692,7 @@ def test_open_finds_the_page_for_an_id(
 
 
 def test_version_names_the_package_users_install(invoke: Callable) -> None:
-    assert invoke(["version"]).stdout == "pulse-ai-cli 2.0.0 · API v2\n"
+    assert invoke(["version"]).stdout == "pulse-ai-cli 2.0.1 · API v2\n"
 
 
 @pytest.mark.parametrize(
